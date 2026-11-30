@@ -1,4 +1,5 @@
 @echo off
+cd /d "%~dp0.."
 REM Invoice Management System - Quick Start Script (Windows)
 REM This script sets up and runs the application
 
@@ -59,7 +60,7 @@ echo.
 
 REM Initialize database
 echo Initializing database...
-python init_db.py
+python -m scripts.init_db
 echo.
 
 REM Run the application

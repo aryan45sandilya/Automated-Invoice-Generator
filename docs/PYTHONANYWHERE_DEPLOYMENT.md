@@ -130,7 +130,7 @@ pip install pymysql
 
 ```bash
 # Run database initialization
-python init_db.py
+python -m scripts.init_db
 ```
 
 You should see: "Database tables created successfully!"

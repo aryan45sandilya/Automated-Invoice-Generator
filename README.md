@@ -91,7 +91,7 @@ copy .env.example .env
 
 **5. Initialize Database**
 ```bash
-python init_db.py
+python -m scripts.init_db
 ```
 
 **6. Run the Application**
@@ -112,13 +112,13 @@ Password: demo123
 
 **Windows:**
 ```bash
-quick_start.bat
+scripts/quick_start.bat
 ```
 
 **Linux/Mac:**
 ```bash
-chmod +x quick_start.sh
-./quick_start.sh
+chmod +x scripts/quick_start.sh
+./scripts/quick_start.sh
 ```
 
 ---
@@ -177,7 +177,7 @@ invoice_management_system/
 │
 ├── 📄 app.py                    # Main application entry point
 ├── ⚙️ config.py                 # Configuration settings
-├── 🗄️ init_db.py                # Database initialization
+├── 🗄️ scripts/init_db.py                # Database initialization
 ├── 📦 requirements.txt          # Python dependencies
 ├── 🪟 requirements-windows.txt  # Windows-specific dependencies
 ├── 🔐 .env                      # Environment variables
@@ -468,7 +468,7 @@ pip install -r requirements-windows.txt
 **Issue: Database not found**
 ```bash
 # Solution: Initialize database
-python init_db.py
+python -m scripts.init_db
 ```
 
 **Issue: Port 5000 already in use**
@@ -490,10 +490,10 @@ Ctrl + F5 for hard refresh
 
 ### Additional Resources
 
-- [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md) - Detailed setup guide
-- [ARCHITECTURE.md](ARCHITECTURE.md) - System architecture
-- [QUICK_REFERENCE.md](QUICK_REFERENCE.md) - Quick reference guide
-- [SETTINGS_GUIDE.md](SETTINGS_GUIDE.md) - Settings configuration
+- [docs/SETUP_INSTRUCTIONS.md](docs/SETUP_INSTRUCTIONS.md) - Detailed setup guide
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) - System architecture
+- [docs/QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md) - Quick reference guide
+- [docs/SETTINGS_GUIDE.md](docs/SETTINGS_GUIDE.md) - Settings configuration
 
 ---
 
@@ -536,3 +536,7 @@ Need help? Here are some resources:
 ⭐ Star this repo if you find it helpful!
 
 </div>
+
+## File organization
+
+Setup, database and host-maintenance helpers are in `scripts/`; detailed guides are in `docs/`. Run `bash scripts/quick_start.sh`, `scripts\quick_start.bat`, or `python -m scripts.init_db` from the repository root. The root build script and Docker configuration remain deployment entry points.

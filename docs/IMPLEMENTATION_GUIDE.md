@@ -44,7 +44,7 @@ copy .env.example .env
 # Edit .env with your settings
 
 # 6. Initialize database
-python init_db.py
+python -m scripts.init_db
 
 # 7. Run the application
 python app.py
@@ -86,7 +86,7 @@ The system uses SQLite by default (perfect for development and small deployments
 
 ```bash
 # Initialize database and create tables
-python init_db.py
+python -m scripts.init_db
 
 # This will:
 # - Create all database tables
@@ -369,7 +369,7 @@ DEFAULT_TAX_RATE=18.0  # Change to your country's tax rate
 **Error: "No such table"**
 ```bash
 # Reinitialize database
-python init_db.py
+python -m scripts.init_db
 ```
 
 **Error: "Database is locked"**
@@ -424,7 +424,7 @@ invoice_management_system/
 │
 ├── app.py                 # Main application entry point
 ├── config.py              # Configuration settings
-├── init_db.py            # Database initialization script
+├── scripts/init_db.py            # Database initialization script
 ├── requirements.txt       # Python dependencies
 │
 ├── models/               # Database models (ORM)

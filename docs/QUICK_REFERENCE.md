@@ -11,7 +11,7 @@ source venv/bin/activate       # Mac/Linux
 pip install -r requirements.txt
 copy .env.example .env         # Windows
 cp .env.example .env           # Mac/Linux
-python init_db.py
+python -m scripts.init_db
 python app.py
 ```
 
@@ -44,7 +44,7 @@ python app.py
 - `requirements.txt` - Python dependencies
 
 ### Database
-- `init_db.py` - Initialize database
+- `scripts/init_db.py` - Initialize database
 - `database/invoices.db` - SQLite database (auto-created)
 
 ### Main Application
@@ -149,7 +149,7 @@ kill -9 <PID>
 ### Database Issues
 ```bash
 # Reinitialize database
-python init_db.py
+python -m scripts.init_db
 ```
 
 ### Module Not Found
@@ -171,7 +171,7 @@ pip install -r requirements.txt
 invoice_management_system/
 ├── app.py                 # Start here
 ├── config.py              # Configuration
-├── init_db.py            # Database setup
+├── scripts/init_db.py            # Database setup
 ├── requirements.txt       # Dependencies
 ├── .env                  # Your settings
 │
@@ -289,14 +289,14 @@ docker-compose up -d
 
 ### Documentation Files
 - `README.md` - Project overview
-- `SETUP_INSTRUCTIONS.md` - Detailed setup
-- `IMPLEMENTATION_GUIDE.md` - Implementation details
-- `ARCHITECTURE.md` - System design
+- `docs/SETUP_INSTRUCTIONS.md` - Detailed setup
+- `docs/IMPLEMENTATION_GUIDE.md` - Implementation details
+- `docs/ARCHITECTURE.md` - System design
 - `COMPLETION_SUMMARY.md` - What's included
 
 ### Quick Start Scripts
-- `quick_start.bat` - Windows
-- `quick_start.sh` - Mac/Linux
+- `scripts/quick_start.bat` - Windows
+- `scripts/quick_start.sh` - Mac/Linux
 
 ---
 
@@ -366,7 +366,7 @@ pip freeze > requirements.txt          # Update list
 pip list --outdated                    # Check updates
 
 # Database
-python init_db.py                      # Initialize
+python -m scripts.init_db                      # Initialize
 python -c "from app import db; db.create_all()"  # Create tables
 
 # Run Application
@@ -389,7 +389,7 @@ docker-compose logs -f                 # View logs
 - [ ] Install dependencies
 - [ ] Copy .env.example to .env
 - [ ] Edit .env with your settings
-- [ ] Run init_db.py
+- [ ] Run scripts/init_db.py
 - [ ] Start application
 - [ ] Register first user
 
