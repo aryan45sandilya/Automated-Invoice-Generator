@@ -9,7 +9,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.0+-green.svg)](https://flask.palletsprojects.com/)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-purple.svg)](https://getbootstrap.com/)
-[![Status](https://img.shields.io/badge/Status-Active-success.svg)]()
+
 
 [Features](#-features) • [Installation](#-quick-start) • [Tech Stack](#-tech-stack) • [Screenshots](#-screenshots) • [Documentation](#-documentation)
 
@@ -513,7 +513,7 @@ Contributions are welcome! Here's how you can help:
 Need help? Here are some resources:
 
 - 📧 Email: support@invoicehub.com
-- 💬 Issues: [GitHub Issues](https://github.com/yourusername/invoicehub/issues)
+- 💬 Issues: [GitHub Issues](https://github.com/aryan45sandilya/Automated-Invoice-Generator/issues)
 - 📖 Documentation: Check the docs folder
 
 ---
