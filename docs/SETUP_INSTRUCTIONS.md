@@ -115,7 +115,7 @@ CURRENCY_SYMBOL=$
 ### Step 5: Initialize Database
 
 ```bash
-python init_db.py
+python -m scripts.init_db
 ```
 
 This will:
@@ -139,13 +139,13 @@ We've included quick start scripts:
 
 **Windows:**
 ```bash
-quick_start.bat
+scripts/quick_start.bat
 ```
 
 **macOS/Linux:**
 ```bash
-chmod +x quick_start.sh
-./quick_start.sh
+chmod +x scripts/quick_start.sh
+./scripts/quick_start.sh
 ```
 
 ---
@@ -191,7 +191,7 @@ invoice_management_system/
 │
 ├── app.py                      # Main application entry point
 ├── config.py                   # Configuration settings
-├── init_db.py                  # Database initialization
+├── scripts/init_db.py                  # Database initialization
 ├── requirements.txt            # Python dependencies
 ├── .env.example               # Environment variables template
 │
@@ -264,7 +264,7 @@ invoice_management_system/
 
 **Error: "No such table"**
 ```bash
-python init_db.py
+python -m scripts.init_db
 ```
 
 **Error: "Database is locked"**

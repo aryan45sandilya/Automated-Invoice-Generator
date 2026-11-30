@@ -16,7 +16,7 @@ All necessary files have been created:
 ### Step 1: Push New Files to GitHub
 
 ```bash
-git add render.yaml build.sh Procfile runtime.txt RENDER_DEPLOYMENT.md
+git add render.yaml build.sh Procfile runtime.txt docs/RENDER_DEPLOYMENT.md
 git commit -m "Add Render deployment configuration"
 git push origin main
 ```
@@ -129,7 +129,7 @@ If using PostgreSQL, you need to initialize the database:
 2. Click **"Shell"** tab
 3. Run:
    ```bash
-   python init_db.py
+   python -m scripts.init_db
    ```
 
 ---

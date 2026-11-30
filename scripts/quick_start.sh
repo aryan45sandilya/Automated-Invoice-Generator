@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 1
+
 # Invoice Management System - Quick Start Script
 # This script sets up and runs the application
 
@@ -54,7 +56,7 @@ echo ""
 
 # Initialize database
 echo "🗄️  Initializing database..."
-python3 init_db.py
+python3 -m scripts.init_db
 echo ""
 
 # Run the application
